@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shamrethaa/coding-practice-leetcode/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/shamrethaa/coding-practice-leetcode/tree/master/0202-happy-number) |
 ## Two Pointers
 |  |
@@ -30,4 +31,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/shamrethaa/coding-practice-leetcode/tree/master/0344-reverse-string) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/shamrethaa/coding-practice-leetcode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
